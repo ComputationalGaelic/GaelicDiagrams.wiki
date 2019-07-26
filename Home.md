@@ -8,3 +8,9 @@
 
 ## Definite Article Nominative Case Singular
 ![](https://github.com/ComputationalGaelic/ComputationalGaelicWebsite/blob/master/images/definite_article_nominative_case_singular.png)
+
+## Highlighted Example
+
+Shows how the gender of the word _òran_ can be traced through the diagram.
+
+![](https://github.com/ComputationalGaelic/ComputationalGaelicWebsite/blob/master/images/example_oran.png)
